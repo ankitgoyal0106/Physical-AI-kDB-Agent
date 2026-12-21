@@ -45,27 +45,9 @@ The tests use a scripted model and a temporary local lake. The first run may nee
 
 This project runs from the command line. A notebook is not required.
 
-## kDB History repo
-https://github.com/ankitgoyal0106/CS-GY6033-Assignments/tree/kdb-history
-## Submission 1.
+**Lake export_1:** https://drive.google.com/drive/folders/1e7s_fye_2ma5IDL8cg7wTOSaeAI8gTlN?usp=drive_link
 
-**Agent code and command-line program:** https://github.com/ankitgoyal0106/CS-GY6033-Assignments/commit/2d62833a3bf925fed26c6cb8e1ef4133d83d52ef
-
-**kDB repository:** https://github.com/ankitgoyal0106/CS-GY6033-Assignments/commit/6be705a8e828d00552f36cd889ea78eb2ea72a30
-
-(Above is the Submission 1 kDB commit containing the ontology, original papers, and annotated PDFs.)
-
-**Lake export:** https://drive.google.com/drive/folders/1e7s_fye_2ma5IDL8cg7wTOSaeAI8gTlN?usp=drive_link
-
-## Submission 2.
-
-**Agent code and command-line program:** https://github.com/ankitgoyal0106/CS-GY6033-Assignments/commit/6b6cc17472b6f237386400b7e80302a5379709e0
-
-**Updated kDB repository:** https://github.com/ankitgoyal0106/CS-GY6033-Assignments/commit/8c7e2b813013e3f2c3757c508605613526aac9d9
-
-**New annotated PDF:** https://github.com/ankitgoyal0106/CS-GY6033-Assignments/blob/8c7e2b813013e3f2c3757c508605613526aac9d9/annotated/2510.13626.pdf
-
-**Lake export:** https://drive.google.com/drive/folders/1MoruDDbI7-JXJAs1rGrxS9SKOamNYxoE?usp=drive_link
+**Lake export_2:** https://drive.google.com/drive/folders/1MoruDDbI7-JXJAs1rGrxS9SKOamNYxoE?usp=drive_link
 
 ## Project Demo
 https://drive.google.com/drive/folders/1Vx8oh1jFeWZvOni61Y2KonkV9lRdjz9q?usp=drive_link
@@ -74,8 +56,6 @@ https://drive.google.com/drive/folders/1Vx8oh1jFeWZvOni61Y2KonkV9lRdjz9q?usp=dri
 
 https://drive.google.com/file/d/12LfeI5zsrnwQw0cXrZZyXBB4WBLgXyeC/view?usp=drive_link
 
-
-https://github.com/ankitgoyal0106/CS-GY6033-Assignments/blob/main/project/Project_report.pdf
 
 
 # Physical AI Knowledge DB (kDB)
