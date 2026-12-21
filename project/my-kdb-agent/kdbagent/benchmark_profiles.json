@@ -1,0 +1,115 @@
+[
+  {
+    "benchmark": "https://kdb.aegean.ai/robotics/benchmarks/libero",
+    "suites": [
+      "https://kdb.aegean.ai/robotics/benchmarks/libero-spatial",
+      "https://kdb.aegean.ai/robotics/benchmarks/libero-object",
+      "https://kdb.aegean.ai/robotics/benchmarks/libero-goal",
+      "https://kdb.aegean.ai/robotics/benchmarks/libero-long",
+      "https://kdb.aegean.ai/robotics/benchmarks/libero"
+    ],
+    "conditions": {
+      "task": {
+        "value": "https://kdb.aegean.ai/robotics/tasks/manipulation",
+        "paper": "2306.03310",
+        "page": 2,
+        "quote": "LIBERO generates 130 language-conditioned robot manipulation tasks"
+      },
+      "embodiment": {
+        "value": "https://kdb.aegean.ai/robotics/embodiments/franka-panda",
+        "paper": "2502.19645",
+        "page": 5,
+        "quote": "which features a Franka Emika Panda arm in simulation"
+      }
+    }
+  },
+  {
+    "benchmark": "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/meta-world",
+    "suites": [
+      "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/meta-world-easy",
+      "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/meta-world-medium",
+      "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/meta-world-hard",
+      "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/meta-world-very-hard"
+    ],
+    "conditions": {
+      "task": {
+        "value": "https://kdb.aegean.ai/robotics/tasks/manipulation",
+        "paper": "2506.01844",
+        "page": 8,
+        "quote": "We evaluate our model on both simulated and real-world robotic manipulation tasks. To evaluate SmolVLA in simulation, we collected a new dataset for MetaWorld"
+      },
+      "embodiment": {
+        "value": "https://kdb.aegean.ai/vla/ankitgoyal/robotics/embodiments/simulated-sawyer",
+        "paper": "2506.01844",
+        "page": 9,
+        "quote": "Swayer (Yu et al., 2020). Is a single 4-DOF controlled robotic arm designed for manipulation tasks."
+      }
+    }
+  },
+  {
+    "benchmark": "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/rt-1-real-world-evaluation",
+    "suites": [
+      "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/rt-1-seen-tasks",
+      "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/rt-1-unseen-tasks",
+      "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/rt-1-distractors",
+      "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/rt-1-backgrounds",
+      "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/rt-1-kitchen-l1",
+      "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/rt-1-kitchen-l2",
+      "https://kdb.aegean.ai/vla/ankitgoyal/robotics/benchmarks/rt-1-kitchen-l3"
+    ],
+    "conditions": {
+      "task": {
+        "value": "https://kdb.aegean.ai/robotics/tasks/manipulation",
+        "paper": "2212.06817",
+        "page": 8,
+        "quote": "36 for picking objects, 35 for knocking objects, 35 for placing things upright"
+      },
+      "embodiment": {
+        "value": "https://kdb.aegean.ai/robotics/embodiments/google-robot",
+        "paper": "2212.06817",
+        "page": 8,
+        "quote": "we evaluate RT-1 with a set of mobile manipulators from Everyday Robots"
+      }
+    }
+  },
+  {
+    "benchmark": "https://kdb.aegean.ai/robotics/benchmarks/libero",
+    "suites": [
+      "https://kdb.aegean.ai/robotics/benchmarks/libero-long"
+    ],
+    "for_paper": "2506.01844",
+    "conditions": {
+      "task": {
+        "value": "https://kdb.aegean.ai/robotics/tasks/long-horizon-manipulation",
+        "paper": "2506.01844",
+        "page": 11,
+        "quote": "correspond to different settings (e.g., spatial, object, goal, long-horizon)"
+      }
+    }
+  },
+  {
+    "benchmark": "https://kdb.aegean.ai/robotics/benchmarks/libero-plus",
+    "suites": [
+      "https://kdb.aegean.ai/robotics/benchmarks/libero-spatial",
+      "https://kdb.aegean.ai/robotics/benchmarks/libero-object",
+      "https://kdb.aegean.ai/robotics/benchmarks/libero-goal",
+      "https://kdb.aegean.ai/robotics/benchmarks/libero-long",
+      "https://kdb.aegean.ai/robotics/benchmarks/libero-plus"
+    ],
+    "for_paper": "2510.13626",
+    "conditions": {
+      "task": {
+        "value": "https://kdb.aegean.ai/robotics/tasks/manipulation",
+        "paper": "2510.13626",
+        "page": 18,
+        "quote": "We began with the 40 evaluation tasks from LIBERO and generated 500 instances for each of the four generalization sub-tasks (Spatial, Object, Goal, Long) across the seven generalization dimensions"
+      },
+      "embodiment": {
+        "value": "https://kdb.aegean.ai/robotics/embodiments/franka-panda",
+        "paper": "2502.19645",
+        "page": 5,
+        "quote": "which features a Franka Emika Panda arm in simulation"
+      }
+    }
+  }
+]

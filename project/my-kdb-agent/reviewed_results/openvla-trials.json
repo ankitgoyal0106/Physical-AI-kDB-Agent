@@ -1,0 +1,26 @@
+{
+  "paper": "2406.09246",
+  "reviews": [
+    {
+      "trials": 1500,
+      "evidence": {
+        "page": 37,
+        "quote": "To ensure lower variance in the experimental results, all methods are evaluated across 500 trials for each task suite, and the reported performance is the average success rate over three random seeds (resulting in 1500 total trials per statistic)."
+      },
+      "cells": [
+        {"page": 37, "value": "78.3", "bbox": [186.85, 183.07, 196.85, 188.78]},
+        {"page": 37, "value": "92.5", "bbox": [250.63, 183.11, 260.63, 188.82]},
+        {"page": 37, "value": "68.3", "bbox": [315.37, 183.07, 325.37, 188.78]},
+        {"page": 37, "value": "50.5", "bbox": [379.63, 183.07, 389.63, 188.78]},
+        {"page": 37, "value": "78.9", "bbox": [186.85, 176.81, 196.85, 182.52]},
+        {"page": 37, "value": "85.7", "bbox": [251.11, 176.81, 261.11, 182.52]},
+        {"page": 37, "value": "84.6", "bbox": [314.89, 176.85, 324.89, 182.56]},
+        {"page": 37, "value": "51.1", "bbox": [379.63, 176.81, 389.63, 182.52]},
+        {"page": 37, "value": "84.7", "bbox": [186.37, 170.59, 196.37, 176.31]},
+        {"page": 37, "value": "88.4", "bbox": [251.11, 170.55, 261.11, 176.27]},
+        {"page": 37, "value": "79.2", "bbox": [315.37, 170.55, 325.37, 176.27]},
+        {"page": 37, "value": "53.7", "bbox": [379.15, 170.59, 389.15, 176.31]}
+      ]
+    }
+  ]
+}

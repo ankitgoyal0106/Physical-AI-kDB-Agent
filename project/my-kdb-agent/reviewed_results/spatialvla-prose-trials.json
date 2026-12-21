@@ -1,0 +1,24 @@
+{
+  "paper": "2501.15830",
+  "reviews": [
+    {
+      "trials": 500,
+      "evidence": {
+        "page": 8,
+        "quote": "We present the success rate (SR) and standard error for each method across four task suites, which are averaged over three random seeds with 500 trials."
+      },
+      "cells": [
+        {
+          "page": 7,
+          "quote": "In particular, SpatialVLA achieves a remarkable 88.2% success rate on the LIBERO-Spatial task, which consists of different object layouts, demonstrating the model’s strong understanding of spatial relationships.",
+          "bbox": [
+            311.97,
+            151.39,
+            563.03,
+            197.21
+          ]
+        }
+      ]
+    }
+  ]
+}

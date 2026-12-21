@@ -1,0 +1,19 @@
+{
+  "paper": "2503.22020",
+  "training": [
+    {
+      "model": "CoT-VLA",
+      "dataset": "BridgeData V2",
+      "role": "Pretraining",
+      "page": 5,
+      "quote": "from the Bridge-V2 dataset, encompassing diverse manipulation tasks. While the dataset was incorporated into the pretraining phase alongside OpenX"
+    },
+    {
+      "model": "CoT-VLA",
+      "dataset": "BridgeData V2",
+      "role": "Fine-tuning",
+      "page": 5,
+      "quote": "we performed additional task-specific fine-tuning exclusively on Bridge-V2 until achieving a training action prediction accuracy threshold of 95%"
+    }
+  ]
+}

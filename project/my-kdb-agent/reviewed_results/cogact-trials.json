@@ -1,0 +1,18 @@
+{
+  "paper": "2411.19650",
+  "reviews": [
+    {
+      "trials": 120,
+      "evidence": {
+        "page": 14,
+        "quote": "of the original trials (24 per task) on the WidowX robot, we repeat each original task trial five times"
+      },
+      "cells": [
+        {"page": 6, "value": "71.7", "bbox": [250.91, 398.84, 266.6, 407.81]},
+        {"page": 6, "value": "50.8", "bbox": [299.98, 398.84, 315.67, 407.81]},
+        {"page": 6, "value": "15.0", "bbox": [364.36, 398.84, 380.05, 407.81]},
+        {"page": 6, "value": "67.5", "bbox": [440.7, 398.84, 456.39, 407.81]}
+      ]
+    }
+  ]
+}

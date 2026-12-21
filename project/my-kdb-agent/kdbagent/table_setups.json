@@ -1,0 +1,107 @@
+{
+  "2510.13626": [
+    {
+      "page": 3,
+      "table": "Table 1",
+      "benchmark": "LIBERO",
+      "benchmark_wide": true,
+      "metric": "Success rate (%)",
+      "trials_reported": false,
+      "columns": [
+        {
+          "column": "Original"
+        },
+        {
+          "column": "Camera",
+          "perturbation": "Camera viewpoint"
+        },
+        {
+          "column": "Robot",
+          "perturbation": "Robot initial state"
+        },
+        {
+          "column": "Language",
+          "perturbation": "Language instruction"
+        },
+        {
+          "column": "Light",
+          "perturbation": "Light conditions"
+        },
+        {
+          "column": "Background",
+          "perturbation": "Background texture"
+        },
+        {
+          "column": "Noise",
+          "perturbation": "Sensor noise"
+        },
+        {
+          "column": "Layout",
+          "perturbation": "Object layout"
+        }
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "To uncover these hidden vulnerabilities, we conduct a comprehensive analysis of contemporary VLA models using the LIBERO (Liu et al., 2023) benchmark as a diagnostic tool."
+        },
+        {
+          "page": 3,
+          "quote": "For each model, the first row reports the task success rate (%) under each perturbation dimension, with the \"Original\" column indicating the performance on unperturbed inputs."
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "table": "Table 2",
+      "benchmark": "LIBERO-Plus",
+      "benchmark_wide": true,
+      "metric": "Success rate (%)",
+      "trials_reported": false,
+      "columns": [
+        {
+          "column": "Camera",
+          "perturbation": "Camera viewpoint"
+        },
+        {
+          "column": "Robot",
+          "perturbation": "Robot initial state"
+        },
+        {
+          "column": "Language",
+          "perturbation": "Language instruction"
+        },
+        {
+          "column": "Light",
+          "perturbation": "Light conditions"
+        },
+        {
+          "column": "Background",
+          "perturbation": "Background texture"
+        },
+        {
+          "column": "Noise",
+          "perturbation": "Sensor noise"
+        },
+        {
+          "column": "Layout",
+          "perturbation": "Object layout"
+        },
+        {
+          "column": "Total",
+          "perturbation": "Perturbation"
+        }
+      ],
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "The corresponding results on the LIBERO-plus benchmark are presented in Table 2."
+        },
+        {
+          "page": 9,
+          "quote": "Table 2: Robustness evaluation across perturbation dimensions, with bold values denoting the highest scores."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+domain: ankitgoyal-robotics
+title: Evaluation terms
+description: Terms grounded in papers from the Physical AI kDB library.
+base_iri: https://kdb.aegean.ai/vla/ankitgoyal/robotics/
+extends: [robotics]
+papers:
+  tinyvla: '2409.12514'
+terms:
+  - slug: tinyvla-bimanual-tasks
+    kind: benchmarks
+    pref_label: TinyVLA bimanual tasks
+    broader: [ankitgoyal-robotics/benchmarks/tinyvla-real-robot-evaluation]
+    scope:
+      - text: TinyVLA reports average success rates for real-robot tasks performed by two UR5 arms.
+        quote:
+          paper: tinyvla
+          page: 4
+          text: Quantitative results for bimanual UR5 real robot experiments. We report the average success rate over 10 trials.
+  - slug: bimanual-ur5
+    kind: embodiments
+    pref_label: Bimanual UR5
+    alt_labels: [Dual UR5, Two UR5 arms]
+    scope:
+      - text: The bimanual setup uses two UR5 robotic arms.
+        quote:
+          paper: tinyvla
+          page: 3
+          text: a bimanual setup with two UR5 robotic arms
+  - slug: bread-transfer-to-plate
+    kind: tasks
+    pref_label: Bread transfer to a plate
+    alt_labels: [PlaceBread, TransferBread]
+    broader: [robotics/tasks/pick-and-place]
+    scope:
+      - text: The two arms cooperate to transfer bread to a plate.
+        quote:
+          paper: tinyvla
+          page: 4
+          text: transferring bread to a plate (TransferBread)
+  - slug: tennis-ball-placement-in-bag
+    kind: tasks
+    pref_label: Tennis ball placement in a bag
+    alt_labels: [PlaceTennisBag]
+    broader: [robotics/tasks/manipulation]
+    scope:
+      - text: The robot unzips a bag and places a tennis ball inside.
+        quote:
+          paper: tinyvla
+          page: 4
+          text: unzipping the bag and placing a tennis ball inside it (PlaceTennisBag)

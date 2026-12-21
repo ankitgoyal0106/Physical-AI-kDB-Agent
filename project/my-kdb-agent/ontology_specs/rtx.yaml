@@ -1,0 +1,77 @@
+domain: ankitgoyal-robotics
+title: Evaluation terms
+description: Terms grounded in papers from the Physical AI kDB library.
+base_iri: https://kdb.aegean.ai/vla/ankitgoyal/robotics/
+extends: [robotics]
+papers:
+  rtx: '2310.08864'
+terms:
+  - slug: rt-x-evaluation
+    kind: benchmarks
+    pref_label: RT-X evaluation
+    scope:
+      - text: The RT-X study evaluates emergent skills and generalization across unseen conditions.
+        quote:
+          paper: rtx
+          page: 6
+          text: Ablations to show the impact of design decisions on generalization (to unseen objects, backgrounds, and environments) and emergent skills (skills from other datasets on the Google Robot)
+  - slug: rt-x-emergent-skills
+    kind: benchmarks
+    pref_label: RT-X emergent skills
+    broader: [rt-x-evaluation]
+    scope:
+      - text: The Google Robot performs tasks found in the Bridge dataset that are absent from the RT-2 dataset.
+        quote:
+          paper: rtx
+          page: 6
+          text: These tasks involve objects and skills that are not present in the RT-2 dataset but occur in the Bridge dataset
+  - slug: rt-x-generalization
+    kind: benchmarks
+    pref_label: RT-X generalization
+    broader: [rt-x-evaluation]
+    scope:
+      - text: The evaluation measures manipulation across unseen objects, environments, and backgrounds.
+        quote:
+          paper: rtx
+          page: 6
+          text: the ability to manipulate unseen objects in unseen environments and against unseen backgrounds
+  - slug: rt-x-in-distribution
+    kind: benchmarks
+    pref_label: RT-X in-distribution evaluation
+    broader: [rt-x-evaluation]
+    scope:
+      - text: The large-dataset RT-X evaluation uses Bridge and RT-1 data for in-distribution comparisons.
+        quote:
+          paper: rtx
+          page: 5
+          text: we consider Bridge [95] and RT-1 [8] for in-distribution evaluation
+  - slug: rt-x-bridge-iris
+    kind: benchmarks
+    pref_label: RT-X Bridge (IRIS)
+    broader: [rt-x-in-distribution]
+    scope:
+      - text: RT-X Table I reports Bridge evaluations on a WidowX at Stanford's IRIS lab.
+        quote:
+          paper: rtx
+          page: 5
+          text: IRIS (Stanford)
+  - slug: rt-x-bridge-rail
+    kind: benchmarks
+    pref_label: RT-X Bridge (RAIL)
+    broader: [rt-x-in-distribution]
+    scope:
+      - text: RT-X Table I reports Bridge evaluations on a WidowX at UC Berkeley's RAIL lab.
+        quote:
+          paper: rtx
+          page: 5
+          text: RAIL Lab (UCB)
+  - slug: rt-x-rt1-six-skills
+    kind: benchmarks
+    pref_label: RT-X RT-1 six skills
+    broader: [rt-x-in-distribution]
+    scope:
+      - text: RT-X Table I reports a six-skill evaluation on the Google Robot.
+        quote:
+          paper: rtx
+          page: 5
+          text: RT-1 paper 6 skills

@@ -1,0 +1,22 @@
+{
+  "paper": "2412.10345",
+  "reviews": [
+    {
+      "trials": 1500,
+      "evidence": {
+        "page": 21,
+        "quote": "For each task, we evaluate each method using three random seeds. For each seed, we perform 50 rollouts with random initial states and report the average performance across all 10 tasks per suite."
+      },
+      "cells": [
+        {"page": 21, "value": "84.6", "bbox": [196.0, 509.37, 211.99, 517.35]},
+        {"page": 21, "value": "85.2", "bbox": [262.56, 509.37, 278.55, 517.35]},
+        {"page": 21, "value": "75.1", "bbox": [325.63, 509.37, 341.61, 517.35]},
+        {"page": 21, "value": "54.1", "bbox": [386.04, 509.37, 402.02, 517.35]},
+        {"page": 21, "value": "82.6", "bbox": [197.5, 500.59, 211.69, 508.57]},
+        {"page": 21, "value": "83.8", "bbox": [264.06, 500.59, 278.25, 508.57]},
+        {"page": 21, "value": "70.4", "bbox": [327.12, 500.59, 341.31, 508.57]},
+        {"page": 21, "value": "45.7", "bbox": [387.53, 500.59, 401.72, 508.57]}
+      ]
+    }
+  ]
+}

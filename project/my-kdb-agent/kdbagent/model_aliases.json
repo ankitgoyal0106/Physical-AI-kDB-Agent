@@ -1,0 +1,18 @@
+{
+  "2506.01844": [
+    {
+      "name": "SmolVLA",
+      "alias": "SmolVLA (0.45B)",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Our main model, contains 450 million parameters"
+        },
+        {
+          "page": 11,
+          "quote": "SmolVLA (0.45B)"
+        }
+      ]
+    }
+  ]
+}

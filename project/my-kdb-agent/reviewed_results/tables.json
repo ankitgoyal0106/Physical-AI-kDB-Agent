@@ -1,0 +1,667 @@
+{
+  "seeds": [
+    "../ontology_specs/tinyvla.yaml",
+    "../ontology_specs/metaworld.yaml",
+    "../ontology_specs/rt1.yaml",
+    "../ontology_specs/tinyvla-bimanual.yaml",
+    "../ontology_specs/rtx.yaml"
+  ],
+  "reviews": [
+    {
+      "paper": "2411.19650",
+      "models": [
+        "Ours"
+      ],
+      "model_names": {
+        "Ours": "CogACT"
+      },
+      "setup": {
+        "page": 6,
+        "table": "Table 2",
+        "metric": "Success rate",
+        "benchmark": "SIMPLER",
+        "suite": "SIMPLER",
+        "embodiment": "WidowX 250",
+        "columns": [
+          {
+            "column": "Put Spoon on Towel",
+            "task": "Pick and place"
+          },
+          {
+            "column": "Put Carrot on Plate",
+            "task": "Pick and place"
+          },
+          {
+            "column": "Stack Green Block on Yellow Block",
+            "task": "Stacking"
+          },
+          {
+            "column": "Put Eggplant in Yellow Basket",
+            "task": "Pick and place"
+          }
+        ],
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "CogACT: A Foundational Vision-Language-Action Model"
+          },
+          {
+            "page": 14,
+            "quote": "of the original trials (24 per task) on the WidowX robot, we repeat each original task trial five times"
+          },
+          {
+            "page": 5,
+            "quote": "Success rate is used as the evaluation metric."
+          },
+          {
+            "page": 6,
+            "quote": "Evaluation results on the WidowX robot in the SIMPLER Visual Matching setting"
+          }
+        ],
+        "trials": 120,
+        "trials_reported": true
+      }
+    },
+    {
+      "paper": "2503.19757",
+      "models": [
+        "Dita",
+        "Dita w/ wrist"
+      ],
+      "setup": {
+        "page": 5,
+        "table": "Table 2",
+        "metric": "Success rate",
+        "benchmark": "LIBERO",
+        "columns": [
+          {
+            "column": "SPATIAL",
+            "suite": "LIBERO-Spatial"
+          },
+          {
+            "column": "OBJECT",
+            "suite": "LIBERO-Object"
+          },
+          {
+            "column": "GOAL",
+            "suite": "LIBERO-Goal"
+          },
+          {
+            "column": "LONG",
+            "suite": "LIBERO-Long"
+          }
+        ],
+        "evidence": [
+          {
+            "page": 5,
+            "quote": "We employ the modified version of LIBERO from OpenVLA [32] as the data source for fine-tuning and evaluation."
+          },
+          {
+            "page": 5,
+            "quote": "Except for Dita results, all other results are sourced from [32]."
+          },
+          {
+            "page": 5,
+            "quote": "Dita w/ wrist"
+          }
+        ],
+        "trials_reported": false
+      },
+      "remaining": "12 copied baselines and 5 average-column values excluded"
+    },
+    {
+      "paper": "2505.06111",
+      "models": [
+        "LAPA\u2217",
+        "MDT\u2020",
+        "MaIL\u2020"
+      ],
+      "model_names": {
+        "LAPA\u2217": "LAPA",
+        "MDT\u2020": "MDT",
+        "MaIL\u2020": "MaIL"
+      },
+      "setup": {
+        "page": 6,
+        "table": "Table I",
+        "metric": "Success rate",
+        "benchmark": "LIBERO",
+        "trials": 500,
+        "trials_reported": true,
+        "columns": [
+          {
+            "column": "Spatial",
+            "suite": "LIBERO-Spatial"
+          },
+          {
+            "column": "Object",
+            "suite": "LIBERO-Object"
+          },
+          {
+            "column": "Goal",
+            "suite": "LIBERO-Goal"
+          },
+          {
+            "column": "Long",
+            "suite": "LIBERO-Long",
+            "task": "Long-horizon manipulation"
+          }
+        ],
+        "evidence": [
+          {
+            "page": 6,
+            "quote": "Methods use additional wrist-view camera inputs."
+          },
+          {
+            "page": 6,
+            "quote": "We reproduced results of LAPA using the Prismatic-7B VLM."
+          },
+          {
+            "page": 6,
+            "quote": "all methods are evaluated over 500 trials per task suite"
+          }
+        ]
+      }
+    },
+    {
+      "paper": "2409.12514",
+      "models": [
+        "Diffusion Policy",
+        "TinyVLA-H"
+      ],
+      "setup": {
+        "page": 3,
+        "table": "Table I",
+        "metric": "Success rate",
+        "benchmark": "Meta-World",
+        "task": "Robot manipulation",
+        "embodiment": "Simulated Sawyer arm",
+        "trials_reported": false,
+        "columns": [
+          {
+            "column": "Easy (28)",
+            "suite": "Meta-World Easy"
+          },
+          {
+            "column": "Medium (11)",
+            "suite": "Meta-World Medium"
+          },
+          {
+            "column": "Hard (6)",
+            "suite": "Meta-World Hard"
+          },
+          {
+            "column": "Very Hard (5)",
+            "suite": "Meta-World Very Hard"
+          }
+        ],
+        "evidence": [
+          {
+            "page": 3,
+            "quote": "We evaluate our approach on MetaWorld."
+          },
+          {
+            "page": 3,
+            "quote": "We report the average success rate."
+          },
+          {
+            "page": 3,
+            "quote": "It is evaluated with 3 seeds, and for each seed, the success rate was averaged over five different iterations."
+          }
+        ]
+      }
+    },
+    {
+      "paper": "2506.01844",
+      "models": [
+        "SmolVLA (0.24B)",
+        "SmolVLA (0.45B)",
+        "SmolVLA (2.25B)",
+        "\u03c0 0 (3.5B)",
+        "\u03c0 0 (3.5B-Paligemma)"
+      ],
+      "remaining": "8 cited TinyVLA comparisons are represented by scores from the original paper",
+      "setup": {
+        "page": 11,
+        "table": "Table 2",
+        "metric": "Success rate",
+        "benchmark": "Meta-World",
+        "task": "Robot manipulation",
+        "embodiment": "Simulated Sawyer arm",
+        "trials_reported": false,
+        "columns": [
+          {
+            "column": "Easy",
+            "suite": "Meta-World Easy"
+          },
+          {
+            "column": "Medium",
+            "suite": "Meta-World Medium"
+          },
+          {
+            "column": "Hard",
+            "suite": "Meta-World Hard"
+          },
+          {
+            "column": "Very Hard",
+            "suite": "Meta-World Very Hard"
+          }
+        ],
+        "evidence": [
+          {
+            "page": 8,
+            "quote": "Meta-World evaluates generalization across 50 tasks of varying difficulty"
+          },
+          {
+            "page": 8,
+            "quote": "10 trials per task, with trials scored as 1 only if the task is fully completed."
+          },
+          {
+            "page": 9,
+            "quote": "Meta-World simulator and the policy control the position and state of the gripper."
+          },
+          {
+            "page": 11,
+            "quote": "Simulation benchmarks (LIBERO and Meta-World). Success rates (%) for various policies."
+          }
+        ],
+        "section": "Meta-World"
+      }
+    },
+    {
+      "paper": "2212.06817",
+      "models": [
+        "Gato",
+        "BC-Z",
+        "BC-Z XL",
+        "RT-1"
+      ],
+      "setup": {
+        "page": 10,
+        "table": "Table 2",
+        "metric": "Success rate",
+        "benchmark": "RT-1 real-world evaluation",
+        "task": "Robot manipulation",
+        "embodiment": "Google Robot",
+        "trials_reported": false,
+        "columns": [
+          {
+            "column": "Seen Tasks",
+            "suite": "RT-1 seen tasks"
+          },
+          {
+            "column": "Unseen Tasks",
+            "suite": "RT-1 unseen tasks"
+          },
+          {
+            "column": "Distractors",
+            "suite": "RT-1 distractors"
+          },
+          {
+            "column": "Backgrounds",
+            "suite": "RT-1 backgrounds"
+          }
+        ],
+        "evidence": [
+          {
+            "page": 4,
+            "quote": "We use mobile manipulators from Everyday Robots"
+          },
+          {
+            "page": 8,
+            "quote": "We evaluate the success rate in experiments to measure performance on training instructions"
+          },
+          {
+            "page": 9,
+            "quote": "all models are trained on the same data as RT-1"
+          },
+          {
+            "page": 10,
+            "quote": "Overall performance of RT-1 and baselines across seen tasks, generalization to unseen tasks, and robustness to distractors and backgrounds."
+          }
+        ]
+      }
+    },
+    {
+      "paper": "2212.06817",
+      "models": [
+        "Gato",
+        "BC-Z",
+        "BC-Z XL",
+        "RT-1"
+      ],
+      "remaining": "the four All entries are aggregates across generalization levels",
+      "setup": {
+        "page": 11,
+        "table": "Table 3",
+        "metric": "Success rate",
+        "benchmark": "RT-1 real-world evaluation",
+        "task": "Robot manipulation",
+        "embodiment": "Google Robot",
+        "trials_reported": false,
+        "columns": [
+          {
+            "column": "L1",
+            "suite": "RT-1 kitchen L1"
+          },
+          {
+            "column": "L2",
+            "suite": "RT-1 kitchen L2"
+          },
+          {
+            "column": "L3",
+            "suite": "RT-1 kitchen L3"
+          }
+        ],
+        "evidence": [
+          {
+            "page": 4,
+            "quote": "We use mobile manipulators from Everyday Robots"
+          },
+          {
+            "page": 9,
+            "quote": "all models are trained on the same data as RT-1"
+          },
+          {
+            "page": 11,
+            "quote": "we compare model success rate in a realistic Google kitchen scenarios across three levels of generalization"
+          },
+          {
+            "page": 11,
+            "quote": "L1 for generalization to the new counter-top layout and lighting conditions, L2 for additionally generalization to unseen distractor objects, L3 for additionally generalization to drastically new task settings, new task objects or in unseen locations like near a sink"
+          }
+        ]
+      }
+    },
+    {
+      "paper": "2405.05941",
+      "setup": {
+        "benchmark": "SIMPLER",
+        "suite": "SIMPLER",
+        "embodiment": "WidowX 250",
+        "trials_reported": false,
+        "table": "TABLE V",
+        "page": 19,
+        "section": "SIMPLER Eval (Visual Matching)",
+        "metric": "Success rate",
+        "columns": [
+          {
+            "task": "Pick and place",
+            "benchmark": "SIMPLER",
+            "suite": "SIMPLER",
+            "embodiment": "WidowX 250",
+            "trials_reported": false,
+            "column": "Put Spoon on Towel"
+          },
+          {
+            "task": "Pick and place",
+            "benchmark": "SIMPLER",
+            "suite": "SIMPLER",
+            "embodiment": "WidowX 250",
+            "trials_reported": false,
+            "column": "Put Carrot on Plate"
+          },
+          {
+            "task": "Stacking",
+            "benchmark": "SIMPLER",
+            "suite": "SIMPLER",
+            "embodiment": "WidowX 250",
+            "trials_reported": false,
+            "column": "Stack Green Block on Yellow Block"
+          },
+          {
+            "task": "Pick and place",
+            "benchmark": "SIMPLER",
+            "suite": "SIMPLER",
+            "embodiment": "WidowX 250",
+            "trials_reported": false,
+            "column": "Put Eggplant in Yellow Basket"
+          }
+        ],
+        "evidence": [
+          {
+            "page": 19,
+            "quote": "TABLE V: Real-world and SAPIEN simulation evaluation results for the WidowX + Bridge setup. We report both the final success rate (\u201cSuccess\u201d) along with partial success (e.g., \u201cGrasp Spoon\u201d)."
+          }
+        ]
+      },
+      "models": [
+        "Octo-Base",
+        "Octo-Small",
+        "RT-1-X"
+      ],
+      "model_names": {},
+      "remaining": "the real-world evaluation belongs to its own section"
+    },
+    {
+      "paper": "2409.12514",
+      "models": [
+        "DP",
+        "OpenVLA",
+        "TinyVLA-H"
+      ],
+      "model_names": {
+        "DP": "Diffusion Policy"
+      },
+      "setup": {
+        "page": 4,
+        "table": "Table III",
+        "metric": "Success rate",
+        "benchmark": "TinyVLA real-robot evaluation",
+        "suite": "TinyVLA bimanual tasks",
+        "embodiment": "Bimanual UR5",
+        "trials": 10,
+        "trials_reported": true,
+        "columns": [
+          {
+            "column": "PlaceBread",
+            "task": "Bread transfer to a plate"
+          },
+          {
+            "column": "StackCubes",
+            "task": "Stacking"
+          },
+          {
+            "column": "PlaceTennisBag",
+            "task": "Tennis ball placement in a bag"
+          }
+        ],
+        "evidence": [
+          {
+            "page": 4,
+            "quote": "Quantitative results for bimanual UR5 real robot experiments. We report the average success rate over 10 trials."
+          },
+          {
+            "page": 4,
+            "quote": "transferring bread to a plate (TransferBread)"
+          },
+          {
+            "page": 4,
+            "quote": "stacking cubes on a plate (StackCubes)"
+          },
+          {
+            "page": 4,
+            "quote": "unzipping the bag and placing a tennis ball inside it (PlaceTennisBag)"
+          }
+        ]
+      }
+    },
+    {
+      "paper": "2310.08864",
+      "models": [
+        "RT-2",
+        "RT-2-X",
+        "RT-2-X (55B, without Bridge)",
+        "RT-2-X (5B, history 2, web co-training)",
+        "RT-2-X (5B, no history, web co-training)",
+        "RT-2-X (5B, history 2, from scratch)",
+        "RT-2-X (5B, history 2, web-pretrained, no web co-training)"
+      ],
+      "layout": {
+        "bbox": [
+          54,
+          52,
+          558,
+          125
+        ],
+        "rows": {
+          "(1) RT-2": "RT-2",
+          "(2) RT-2-X": "RT-2-X",
+          "(3) RT-2-X": {
+            "name": "RT-2-X (55B, without Bridge)",
+            "configuration": "55B none Robotics data except Bridge Yes Web-pretrained"
+          },
+          "(4) RT-2-X": {
+            "name": "RT-2-X (5B, history 2, web co-training)",
+            "configuration": "5B 2 Robotics data Yes Web-pretrained"
+          },
+          "(5) RT-2-X": {
+            "name": "RT-2-X (5B, no history, web co-training)",
+            "configuration": "5B none Robotics data Yes Web-pretrained"
+          },
+          "(6) RT-2-X": {
+            "name": "RT-2-X (5B, history 2, from scratch)",
+            "configuration": "5B 2 Robotics data No From scratch"
+          },
+          "(7) RT-2-X": {
+            "name": "RT-2-X (5B, history 2, web-pretrained, no web co-training)",
+            "configuration": "5B 2 Robotics data No Web-pretrained"
+          }
+        }
+      },
+      "setup": {
+        "page": 6,
+        "table": "Table II",
+        "metric": "Success rate",
+        "benchmark": "RT-X evaluation",
+        "task": "Robot manipulation",
+        "embodiment": "Google Robot",
+        "trials_reported": false,
+        "columns": [
+          {
+            "column": "Emergent Skills Evaluation",
+            "suite": "RT-X emergent skills"
+          },
+          {
+            "column": "RT-2 Generalization Evaluation",
+            "suite": "RT-X generalization"
+          }
+        ],
+        "evidence": [
+          {
+            "page": 6,
+            "quote": "TABLE II: Ablations to show the impact of design decisions on generalization"
+          },
+          {
+            "page": 6,
+            "quote": "To investigate the transfer of knowledge across robots, we conduct experiments with the Google Robot"
+          },
+          {
+            "page": 6,
+            "quote": "the ability to manipulate unseen objects in unseen environments and against unseen backgrounds"
+          }
+        ]
+      },
+      "model_evidence": {
+        "RT-2": {
+          "page": 6,
+          "quote": "(1) RT-2"
+        },
+        "RT-2-X": {
+          "page": 6,
+          "quote": "(2) RT-2-X"
+        }
+      }
+    },
+    {
+      "paper": "2310.08864",
+      "models": [
+        "Original Method",
+        "RT-1",
+        "RT-1-X",
+        "RT-2-X (55B)"
+      ],
+      "model_names": {
+        "Original Method": "LCBC",
+        "RT-2-X (55B)": "RT-2-X"
+      },
+      "layout": {
+        "bbox": [
+          54,
+          187,
+          298,
+          267
+        ],
+        "row_labels_bbox": [
+          54,
+          228,
+          115,
+          266
+        ],
+        "rows": {
+          "Original Method": "Original Method",
+          "RT-1": "RT-1",
+          "RT-1-X": "RT-1-X",
+          "RT-2-X (55B)": "RT-2-X (55B)"
+        }
+      },
+      "setup": {
+        "page": 5,
+        "table": "Table I",
+        "metric": "Success rate",
+        "benchmark": "RT-X in-distribution evaluation",
+        "task": "Robot manipulation",
+        "trials_reported": false,
+        "columns": [
+          {
+            "column": "IRIS (Stanford)",
+            "suite": "RT-X Bridge (IRIS)",
+            "embodiment": "WidowX"
+          },
+          {
+            "column": "RAIL Lab (UCB)",
+            "suite": "RT-X Bridge (RAIL)",
+            "embodiment": "WidowX"
+          },
+          {
+            "column": "Google Robotic Lab",
+            "suite": "RT-X RT-1 six skills",
+            "embodiment": "Google Robot"
+          }
+        ],
+        "evidence": [
+          {
+            "page": 5,
+            "quote": "TABLE I: Parameter count scaling experiment"
+          },
+          {
+            "page": 5,
+            "quote": "we consider Bridge [95] and RT-1 [8] for in-distribution evaluation"
+          },
+          {
+            "page": 5,
+            "quote": "respective robots: WidowX and Google Robot"
+          },
+          {
+            "page": 5,
+            "quote": "trained on the dataset in isolation"
+          }
+        ]
+      },
+      "model_evidence": {
+        "LCBC": {
+          "page": 5,
+          "quote": "LCBC [95]"
+        },
+        "RT-1": {
+          "page": 5,
+          "quote": "RT-1 baseline"
+        },
+        "RT-1-X": {
+          "page": 5,
+          "quote": "RT-1-X model"
+        }
+      }
+    }
+  ]
+}

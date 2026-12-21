@@ -1,0 +1,49 @@
+domain: ankitgoyal-robotics
+title: Evaluation terms
+description: Terms grounded in papers from the Physical AI kDB library.
+base_iri: https://kdb.aegean.ai/vla/ankitgoyal/robotics/
+extends: [robotics]
+papers:
+  tinyvla: '2409.12514'
+terms:
+  - slug: tinyvla-real-robot-evaluation
+    kind: benchmarks
+    pref_label: TinyVLA real-robot evaluation
+    scope:
+      - text: TinyVLA reports quantitative results from real-robot experiments.
+        quote:
+          paper: tinyvla
+          page: 4
+          text: Quantitative results in real-world experiments.
+  - slug: tinyvla-single-arm-tasks
+    kind: benchmarks
+    pref_label: TinyVLA single-arm tasks
+    broader: [tinyvla-real-robot-evaluation]
+    scope:
+      - text: TinyVLA evaluates each model for 20 trials per task in the single-arm setting.
+        quote:
+          paper: tinyvla
+          page: 4
+          text: We evaluate each model 20 trials per task in single arm setting.
+  - slug: mug-uprighting
+    kind: tasks
+    pref_label: Mug uprighting
+    alt_labels: [FlipMug]
+    broader: [robotics/tasks/manipulation]
+    scope:
+      - text: The task brings a tipped-over mug upright.
+        quote:
+          paper: tinyvla
+          page: 4
+          text: uprighting a tipped-over mug (FlipMug)
+  - slug: box-lid-opening
+    kind: tasks
+    pref_label: Box lid opening
+    alt_labels: [OpenBox]
+    broader: [robotics/tasks/manipulation]
+    scope:
+      - text: The task opens the lid of a box.
+        quote:
+          paper: tinyvla
+          page: 4
+          text: opening the lid of the box (OpenBox)

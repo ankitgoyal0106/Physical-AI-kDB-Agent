@@ -1,0 +1,94 @@
+{
+  "paper": "2502.19645",
+  "reviews": [
+    {
+      "trials": 1500,
+      "previous_trials": 500,
+      "evidence": {
+        "page": 6,
+        "quote": "Baseline results are from the original papers, except for Diffusion Policy, Octo, and the original OpenVLA policies, whose results are reported by Kim et al. [23]."
+      },
+      "cells": [
+        {
+          "page": 6,
+          "value": "84.7",
+          "bbox": [341.68, 560.29, 355.16, 568.0]
+        },
+        {
+          "page": 6,
+          "value": "88.4",
+          "bbox": [377.29, 560.29, 390.78, 568.0]
+        },
+        {
+          "page": 6,
+          "value": "79.2",
+          "bbox": [412.91, 560.29, 426.39, 568.0]
+        },
+        {
+          "page": 6,
+          "value": "53.7",
+          "bbox": [448.52, 560.29, 462.01, 568.0]
+        }
+      ]
+    },
+    {
+      "trials": 1500,
+      "previous_trials": 500,
+      "evidence": {
+        "paper": "2406.09246",
+        "page": 37,
+        "quote": "To ensure lower variance in the experimental results, all methods are evaluated across 500 trials for each task suite, and the reported performance is the average success rate over three random seeds (resulting in 1500 total trials per statistic)."
+      },
+      "cells": [
+        {
+          "page": 6,
+          "value": "84.7",
+          "bbox": [341.68, 560.29, 355.16, 568.0]
+        },
+        {
+          "page": 6,
+          "value": "88.4",
+          "bbox": [377.29, 560.29, 390.78, 568.0]
+        },
+        {
+          "page": 6,
+          "value": "79.2",
+          "bbox": [412.91, 560.29, 426.39, 568.0]
+        },
+        {
+          "page": 6,
+          "value": "53.7",
+          "bbox": [448.52, 560.29, 462.01, 568.0]
+        }
+      ]
+    },
+    {
+      "trials": 2000,
+      "evidence": {
+        "page": 6,
+        "quote": "OpenVLA results from this work are averaged over 500 trials for each task suite (10 tasks × 50 episodes)."
+      },
+      "cells": [
+        {
+          "page": 6,
+          "value": "97.1",
+          "bbox": [485.01, 365.44, 498.49, 373.15]
+        }
+      ]
+    },
+    {
+      "trials": 2000,
+      "evidence": {
+        "page": 1,
+        "quote": "average success rate across four task suites from 76.5% to 97.1%"
+      },
+      "cells": [
+        {
+          "page": 6,
+          "value": "97.1",
+          "bbox": [485.01, 365.44, 498.49, 373.15]
+        }
+      ]
+    }
+  ]
+}

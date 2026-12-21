@@ -1,0 +1,102 @@
+domain: ankitgoyal-robotics
+title: Evaluation terms
+description: Terms grounded in papers from the Physical AI kDB library.
+base_iri: https://kdb.aegean.ai/vla/ankitgoyal/robotics/
+extends:
+- robotics
+papers:
+  rt1: '2212.06817'
+terms:
+- slug: rt-1-real-world-evaluation
+  kind: benchmarks
+  pref_label: RT-1 real-world evaluation
+  scope:
+  - text: The RT-1 paper evaluates robot policies on training instructions, generalization,
+      and robustness.
+    quote:
+      paper: rt1
+      page: 8
+      text: We evaluate the success rate in experiments to measure performance on
+        training instructions
+- slug: rt-1-seen-tasks
+  kind: benchmarks
+  pref_label: RT-1 seen tasks
+  broader:
+  - rt-1-real-world-evaluation
+  scope:
+  - text: Policy performance is evaluated on instructions present during training.
+    quote:
+      paper: rt1
+      page: 23
+      text: Seen tasks. We evaluate on 744 tasks present in the training dataset.
+- slug: rt-1-unseen-tasks
+  kind: benchmarks
+  pref_label: RT-1 unseen tasks
+  broader:
+  - rt-1-real-world-evaluation
+  scope:
+  - text: The evaluation holds out specific combinations of skills and objects during
+      training.
+    quote:
+      paper: rt1
+      page: 23
+      text: While the unseen instructions’ specific combinations of skills and objects
+        are not seen during training
+- slug: rt-1-distractors
+  kind: benchmarks
+  pref_label: RT-1 distractors
+  broader:
+  - rt-1-real-world-evaluation
+  scope:
+  - text: The evaluation introduces incrementally more distractor objects.
+    quote:
+      paper: rt1
+      page: 23
+      text: with incrementally more distractor objects added to the scene
+- slug: rt-1-backgrounds
+  kind: benchmarks
+  pref_label: RT-1 backgrounds
+  broader:
+  - rt-1-real-world-evaluation
+  scope:
+  - text: The evaluation changes kitchens, lighting, and counter surfaces.
+    quote:
+      paper: rt1
+      page: 9
+      text: The background robustness was tested by evaluating in new kitchens (which
+        have different lighting and background visuals) and with different counter
+        surfaces
+- slug: rt-1-kitchen-l1
+  kind: benchmarks
+  pref_label: RT-1 kitchen L1
+  broader:
+  - rt-1-real-world-evaluation
+  scope:
+  - text: Kitchen generalization level 1 changes the counter-top layout and lighting.
+    quote:
+      paper: rt1
+      page: 11
+      text: L1 for generalization to the new counter-top layout and lighting conditions
+- slug: rt-1-kitchen-l2
+  kind: benchmarks
+  pref_label: RT-1 kitchen L2
+  broader:
+  - rt-1-real-world-evaluation
+  scope:
+  - text: Kitchen generalization level 2 additionally introduces unseen distractors.
+    quote:
+      paper: rt1
+      page: 11
+      text: L2 for additionally generalization to unseen distractor objects
+- slug: rt-1-kitchen-l3
+  kind: benchmarks
+  pref_label: RT-1 kitchen L3
+  broader:
+  - rt-1-real-world-evaluation
+  scope:
+  - text: Kitchen generalization level 3 adds new task settings, objects, or locations.
+    quote:
+      paper: rt1
+      page: 11
+      text: L3 for additionally generalization to drastically new task settings, new
+        task objects or in unseen locations like near a sink

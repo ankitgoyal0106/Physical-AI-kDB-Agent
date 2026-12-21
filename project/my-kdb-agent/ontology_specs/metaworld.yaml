@@ -1,0 +1,79 @@
+domain: ankitgoyal-robotics
+title: Evaluation terms
+description: Terms grounded in papers from the Physical AI kDB library.
+base_iri: https://kdb.aegean.ai/vla/ankitgoyal/robotics/
+extends:
+- robotics
+papers:
+  tinyvla: '2409.12514'
+  smolvla: '2506.01844'
+terms:
+- slug: meta-world
+  kind: benchmarks
+  pref_label: Meta-World
+  alt_labels:
+  - MetaWorld
+  scope:
+  - text: Meta-World evaluates generalization across 50 robotic manipulation tasks
+      of varying difficulty.
+    quote:
+      paper: smolvla
+      page: 8
+      text: Meta-World evaluates generalization across 50 tasks of varying difficulty
+- slug: meta-world-easy
+  kind: benchmarks
+  pref_label: Meta-World Easy
+  broader:
+  - meta-world
+  scope:
+  - text: TinyVLA reports 28 tasks in the easy difficulty group.
+    quote:
+      paper: tinyvla
+      page: 3
+      text: Easy (28)
+- slug: meta-world-medium
+  kind: benchmarks
+  pref_label: Meta-World Medium
+  broader:
+  - meta-world
+  scope:
+  - text: TinyVLA reports 11 tasks in the medium difficulty group.
+    quote:
+      paper: tinyvla
+      page: 3
+      text: Medium (11)
+- slug: meta-world-hard
+  kind: benchmarks
+  pref_label: Meta-World Hard
+  broader:
+  - meta-world
+  scope:
+  - text: TinyVLA reports 6 tasks in the hard difficulty group.
+    quote:
+      paper: tinyvla
+      page: 3
+      text: Hard (6)
+- slug: meta-world-very-hard
+  kind: benchmarks
+  pref_label: Meta-World Very Hard
+  broader:
+  - meta-world
+  scope:
+  - text: TinyVLA reports 5 tasks in the very hard difficulty group.
+    quote:
+      paper: tinyvla
+      page: 3
+      text: Very Hard (5)
+- slug: simulated-sawyer
+  kind: embodiments
+  pref_label: Simulated Sawyer arm
+  alt_labels:
+  - Sawyer
+  - Sawyer arm
+  scope:
+  - text: The Meta-World simulator uses a Sawyer arm for manipulation tasks.
+    quote:
+      paper: smolvla
+      page: 9
+      text: Swayer (Yu et al., 2020). Is a single 4-DOF controlled robotic arm designed
+        for manipulation tasks.

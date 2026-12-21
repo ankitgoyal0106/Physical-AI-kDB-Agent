@@ -1,0 +1,43 @@
+{
+  "2510.13626": {
+    "starting_checkpoint": "OpenVLA-OFT",
+    "resulting_model": "LIBERO-Plus post-trained OpenVLA-OFT",
+    "training_dataset": "LIBERO-Plus generalized training dataset",
+    "dataset_labels": [
+      "generalized dataset",
+      "generalized training dataset",
+      "LIBERO generalized training dataset"
+    ],
+    "training_evidence": [
+      {
+        "page": 8,
+        "quote": "Using this dataset, we conducted mixed fine-tuning starting from the official OpenVLA-OFT weights."
+      },
+      {
+        "page": 20,
+        "quote": "Using this dataset, we performed mixed fine-tuning based on the official OpenVLA-OFT weights."
+      }
+    ],
+    "context_evidence": [
+      {
+        "page": 8,
+        "quote": "Leveraging our highly automated generalization pipeline, we constructed an extensive training dataset comprising over 20,000 successful trajectories."
+      },
+      {
+        "page": 9,
+        "quote": "The bottom row (+ PT) shows the performance of our post-training method, with absolute improvements over the baseline (OpenVLA-OFT_m) indicated by upward arrows."
+      },
+      {
+        "page": 19,
+        "quote": "The generalized training dataset consists of over 20,000 successful trajectories, covering a wide range of task variations and environment configurations."
+      },
+      {
+        "page": 15,
+        "quote": "B.2 OpenVLA (Kim et al., 2024) and OpenVLA-OFTs (Kim et al., 2025)"
+      }
+    ],
+    "model_group_labels": [
+      "OpenVLA-OFTs"
+    ]
+  }
+}
